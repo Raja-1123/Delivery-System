@@ -1,0 +1,10 @@
+.support-home {
+  text-align: center;
+  margin-top: 50px;
+  background-color: #e6e6fa;
+  padding: 20px;
+  border-radius: 10px;
+}
+.support-home h1 {
+  color: #6a5acd;
+}

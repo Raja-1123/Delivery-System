@@ -1,0 +1,10 @@
+.delivery-home {
+  text-align: center;
+  margin-top: 50px;
+  background-color: #fff8dc;
+  padding: 20px;
+  border-radius: 10px;
+}
+.delivery-home h1 {
+  color: #ff8c00;
+}

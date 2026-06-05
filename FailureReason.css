@@ -1,0 +1,52 @@
+.failure-modal {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: rgba(0,0,0,0.4);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+
+.failure-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 600px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+}
+
+.failure-card h4 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.banner-warn {
+  background: #fffbeb;
+  color: #b45309;
+  border: 1px solid #fde68a;
+  padding: 12px;
+  border-radius: 8px;
+  margin: 15px 0;
+}
+
+.btn-secondary {
+  background-color: #e5e7eb;
+  color: #111827;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  background-color: #c7c7c7;
+}
+
+.footer-note {
+  font-size: 0.85em;
+  color: #6b7280;
+  margin-top: 10px;
+}
